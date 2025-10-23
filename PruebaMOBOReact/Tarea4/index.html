@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Importamos la dependencia de TailwindCSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Control Panel</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <!-- Poneos fondo azul y justificamos los elementos, ademas de hacerlo flexible para los elementos que vayamos a poner dentro  -->
+    <header class="bg-blue-400 flex justify-between">
+        <!-- Ponemos un color suave para los elemenos y tipografia "negrita"-->
+        <h1 class="text-indigo-50 text-xl font-bold">Panel de Control</h1>
+        <!-- Ademas ponermos un hover el boton de cerrar -->
+        <button class="text-indigo-50 text-md font-semibold hover:bg-sky-700 transition">Cerrar Sesion</button>
+    </header>
+
+    <!-- Contenedor principal para el panel -->
+    <div class="flex md:flex-row min-h-screen">
+        <!-- Barra lateral -->
+        
+        <!-- Usamos un fondo gris y ponemos por defecto un width con base al contenido de del nav y un padding de 4 -->
+        <aside class="bg-gray-100 w-max md:w-xs  border-r border-gray-200 p-4">
+            <!-- Usamos un flex y flex-col para organizar los elementos del nav y estilo semi-negritas para mejor visibilidad  -->
+            <nav class="flex flex-col font-semibold">
+                <!-- Para las anclas usamos un padding de 2 para cada elemento, un border radius small, un hover y active para que sea mas representativo al seleccionar una opcion de la barra lateral -->
+                <!-- Tambien usamos transition para una ilusion de suavidad al interactuar con la interfaz -->
+                <a class="p-2 rounded-sm hover:bg-blue-100 active:bg-blue-400 transition">Inicio</a>
+                <a class="p-2 rounded-sm hover:bg-blue-100 active:bg-blue-400 transition">Acerca de</a>
+                <a class="p-2 rounded-sm hover:bg-blue-100 active:bg-blue-400 transition">Productos</a>
+            </nav>
+        </aside>
+
+        <!-- Panel principal -->
+        <!-- Usamos padding de 6 para centar mejor los elementos -->
+        <main class="p-6">
+            <!-- Usamos un texto grande y en negritas ademas de un margin buttom para separar el titulo de las cartas -->
+            <h2 class="text-2xl font-bold mb-8">Bienvenido!</h2>
+            <!-- Activamos el grid layout y dividimos el grid en 3 columnas iguales que cambia a una conforme se vaya acortando la pantalla con un espacio de 4-->
+            <div class="grid md:grid-cols-3 gap-4">
+                <!-- Usamos un color suave y una sombre tenue con un padding de 4 para centrar mejor el contenido de la tarjeta-->
+                <!-- Ademas usamos hover y transition para dar la sensacion de una interfaz mas responsiva y moderna -->
+                <div class="bg-teal-100 shadow-md p-4 rounded-2xl hover:shadow-xl transition">
+                    <!-- Damos distincion al titulo haciendola negrita y lo separamos del cuerpo con un margin-buttom de 4 -->
+                    <h3 class="font-bold mb-4">Card 1</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta repudiandae eos et quo aperiam commodi mollitia, rem explicabo nihil, dolorem architecto provident quas quia ab nemo deleniti, eveniet autem asperiores.</p>
+                </div>
+                <div class="bg-teal-100 shadow-md p-2 rounded-2xl hover:shadow-xl transition">
+                    <h3 class="font-bold mb-4">Card 2</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Reprehenderit excepturi autem sunt asperiores placeat, magnam doloribus eum vitae eveniet minus illo aperiam similique voluptatum veritatis sit eaque nulla nisi eos.</p>
+                </div>
+                <div class="bg-teal-100 shadow-md p-2 rounded-2xl hover:shadow-xl transition">
+                    <h3 class="font-bold mb-4">Card 2</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero natus saepe, ipsa reprehenderit quam corporis dolorem soluta officia laboriosam harum nihil, velit reiciendis. Autem ad cupiditate nihil eum incidunt error?</p>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

@@ -1,0 +1,5 @@
+id,nombre,descripcion,estado
+1,Antonio,,inactivo
+2,Diana,Hola Python,activo
+3,Miguel,,activo
+4,Ana,Hola Mundo,inactivo
